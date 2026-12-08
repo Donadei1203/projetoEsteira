@@ -1,0 +1,92 @@
+
+.button-component {
+  width: 190px;
+  padding: 10px;
+  background: #101b2a;
+  border: 1px solid #34465d;
+  border-radius: 10px;
+  color: #f1f5f9;
+  user-select: none;
+}
+
+.button-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.button-header strong {
+  font-size: 11px;
+}
+
+.button-header span {
+  color: #94a3b8;
+  font-size: 8px;
+  font-weight: 800;
+}
+
+.button-body {
+  height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button-base {
+  width: 54px;
+  height: 54px;
+  background: #343c48;
+  border: 2px solid #64748b;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 7px rgba(0,0,0,.35);
+}
+
+.button-cap {
+  width: 31px;
+  height: 31px;
+  background: #dc3545;
+  border: 2px solid #8f1d2a;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 0 3px 4px rgba(255,255,255,.2);
+}
+
+.button-cap-center {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.12);
+}
+
+.button-terminal {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 0 7px;
+}
+
+.button-terminal span {
+  width: 8px;
+  height: 8px;
+  background: #d9b65c;
+  border: 1px solid #8d7132;
+  border-radius: 2px;
+}
+
+.button-terminal button { padding: 0; cursor: crosshair; }.button-terminal button:hover { background: #66dcbc; border-color: #d9ffff; box-shadow: 0 0 0 3px #50d5ac44; }
+.button-terminal button.terminal-selected { background: #54e0b8; border-color: #e2fff8; box-shadow: 0 0 0 4px #4fe1b375, 0 0 14px #4fe1b3; }
+
+.button-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  color: #94a3b8;
+  font-size: 8px;
+  font-weight: 800;
+}

@@ -1,0 +1,165 @@
+
+.esp32cam-node {
+  width: 330px;
+  padding: 10px;
+  background: #101b2a;
+  border: 1px solid #18b99b;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+  color: #f1f5f9;
+  user-select: none;
+}
+
+.esp32cam-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.esp32cam-header strong {
+  font-size: 12px;
+}
+
+.esp32cam-status {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #18b99b;
+  box-shadow: 0 0 8px #18b99b;
+}
+
+.esp32cam-version {
+  margin-left: auto;
+  color: #18b99b;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.esp32cam-board {
+  display: grid;
+  grid-template-columns: 65px 1fr 65px;
+  align-items: center;
+  min-height: 190px;
+  padding: 12px 5px;
+  background: #126b54;
+  border: 3px solid #0b473a;
+  border-radius: 7px;
+  box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.25);
+}
+
+.esp32cam-pins {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.esp32cam-pin {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 13px;
+}
+
+.esp32cam-pin-label {
+  color: #e2e8f0;
+  font-size: 8px;
+  font-weight: 800;
+}
+
+.esp32cam-pin-contact {
+  display: block;
+  flex-shrink: 0;
+  width: 9px;
+  height: 9px;
+  background: #d9b65c;
+  border: 1px solid #8d7132;
+  border-radius: 2px;
+  cursor: crosshair;
+}
+
+.esp32cam-pin-contact:hover { background: #66dcbc; border-color: #d9ffff; box-shadow: 0 0 0 3px #50d5ac44; }
+.esp32cam-pin-contact { padding: 0; }
+.esp32cam-pin-contact.terminal-selected { background: #54e0b8; border-color: #e2fff8; box-shadow: 0 0 0 4px #4fe1b375, 0 0 14px #4fe1b3; }
+
+.esp32cam-pins.left .esp32cam-pin {
+  justify-content: flex-end;
+}
+
+.esp32cam-pins.right .esp32cam-pin {
+  justify-content: flex-start;
+}
+
+.esp32cam-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.esp32cam-camera {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #dbeafe;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.esp32cam-lens {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 47px;
+  height: 47px;
+  background: #202b39;
+  border: 4px solid #aab4bd;
+  border-radius: 50%;
+}
+
+.esp32cam-lens-inner {
+  width: 25px;
+  height: 25px;
+  border: 3px solid #64748b;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #60a5fa, #10223c 65%);
+}
+
+.esp32cam-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 43px;
+  background: #202832;
+  border: 2px solid #59636c;
+  border-radius: 4px;
+  font-size: 9px;
+  gap: 3px;
+}
+
+.esp32cam-chip strong {
+  color: #18b99b;
+}
+
+.esp32cam-antenna {
+  width: 95%;
+  padding: 5px;
+  border: 1px dashed #a8d5c8;
+  border-radius: 3px;
+  text-align: center;
+  color: #c7e9dc;
+  font-size: 7px;
+  letter-spacing: 1px;
+}
+
+.esp32cam-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  color: #94a3b8;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}

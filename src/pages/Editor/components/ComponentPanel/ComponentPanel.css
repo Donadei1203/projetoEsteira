@@ -1,0 +1,154 @@
+
+.component-panel {
+  width: 280px;
+  min-width: 280px;
+  background: #111c2c;
+  border: 1px solid #26364b;
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  position: sticky;
+  top: 18px;
+  align-self: flex-start;
+  max-height: calc(100vh - 36px);
+  overflow-y: auto;
+}
+
+.component-panel-heading h3 {
+  color: #f1f5f9;
+  font-size: 19px;
+  margin: 8px 0;
+}
+
+.component-panel-heading p {
+  color: #94a3b8;
+  font-size: 12px;
+  margin: 0;
+}
+
+.panel-eyebrow {
+  color: #18b99b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.component-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.component-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px;
+  background: #19283b;
+  border: 1px solid #293b52;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.component-item:hover {
+  border-color: #18b99b;
+  background: #1c3043;
+}
+
+.component-icon {
+  width: 39px;
+  height: 39px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+}
+
+.component-icon.blue {
+  color: #60a5fa;
+  background: #1e3a5f;
+}
+
+.component-icon.green {
+  color: #4ade80;
+  background: #164b3b;
+}
+
+.component-icon.orange {
+  color: #fb923c;
+  background: #58351f;
+}
+
+.component-icon.purple {
+  color: #c084fc;
+  background: #432b60;
+}
+
+.component-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  flex: 1;
+}
+
+.component-info strong {
+  color: #e2e8f0;
+  font-size: 12px;
+}
+
+.component-info span {
+  color: #94a3b8;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.component-add {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid #36516a;
+  border-radius: 7px;
+  background: #20364a;
+  color: #18b99b;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.component-add:hover {
+  background: #18b99b;
+  color: #071b1a;
+}
+
+.component-panel-footer {
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid #293b52;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.component-panel-footer span {
+  color: #94a3b8;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+
+.component-panel-footer strong {
+  color: #18b99b;
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .component-panel {
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
+}

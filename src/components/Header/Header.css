@@ -1,0 +1,95 @@
+
+.app-header {
+  min-height: 91px;
+  padding: 20px 35px;
+  border-bottom: 1px solid #202c35;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.header-heading h1 {
+  margin: 0;
+  font-size: 23px;
+  font-weight: 650;
+  color: #edf4f6;
+}
+
+.header-heading p {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: #82939e;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+}
+
+.header-icon {
+  position: relative;
+  border: none;
+  background: transparent;
+  color: #94a6af;
+  cursor: pointer;
+}
+
+.notification span {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #49d8b3;
+}
+
+.header-divider {
+  height: 32px;
+  width: 1px;
+  background: #28353d;
+}
+
+.profile-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  background: transparent;
+  color: #dce7eb;
+  cursor: pointer;
+}
+
+.profile-avatar {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #244744;
+  color: #6ce1c1;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 3px;
+}
+
+.profile-info strong {
+  font-size: 11px;
+}
+
+.profile-info span {
+  font-size: 10px;
+  color: #81939d;
+}
+
+.profile-button > svg {
+  color: #81939d;
+}

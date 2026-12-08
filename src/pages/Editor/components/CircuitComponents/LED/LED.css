@@ -1,0 +1,93 @@
+
+.led-component {
+  width: 150px;
+  padding: 10px;
+  background: #101b2a;
+  border: 1px solid #34465d;
+  border-radius: 10px;
+  color: #f1f5f9;
+  user-select: none;
+}
+
+.led-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.led-model {
+  color: #94a3b8;
+  font-size: 9px;
+}
+
+.led-body {
+  height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.led-bulb {
+  width: 42px;
+  height: 42px;
+  border-radius: 50% 50% 42% 42%;
+  border: 2px solid rgba(255,255,255,.35);
+  background: #dc2626;
+  position: relative;
+  box-shadow: 0 0 12px rgba(220,38,38,.3);
+}
+
+.led-red .led-bulb { background: #dc2626; }
+.led-green .led-bulb { background: #16a34a; }
+.led-blue .led-bulb { background: #2563eb; }
+.led-yellow .led-bulb { background: #eab308; }
+
+.led-bulb-highlight {
+  position: absolute;
+  width: 10px;
+  height: 17px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.35);
+  top: 6px;
+  left: 8px;
+  transform: rotate(30deg);
+}
+
+.led-leg {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.led-leg-wire {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background: #b8c1cc;
+}
+
+.led-terminal {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #d9b65c;
+  border: 1px solid #8d7132;
+  padding: 0;
+  cursor: crosshair;
+}
+
+.led-terminal:hover { background: #66dcbc; border-color: #d9ffff; box-shadow: 0 0 0 3px #50d5ac44; }
+.led-terminal.terminal-selected { background: #54e0b8; border-color: #e2fff8; box-shadow: 0 0 0 4px #4fe1b375, 0 0 14px #4fe1b3; }
+
+.led-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  color: #94a3b8;
+  font-size: 7px;
+  font-weight: 800;
+}

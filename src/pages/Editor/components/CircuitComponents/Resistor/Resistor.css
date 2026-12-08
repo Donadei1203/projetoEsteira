@@ -1,0 +1,96 @@
+
+.resistor-component {
+  width: 190px;
+  padding: 10px;
+  background: #101b2a;
+  border: 1px solid #34465d;
+  border-radius: 10px;
+  color: #f1f5f9;
+  user-select: none;
+}
+
+.resistor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  margin-bottom: 15px;
+}
+
+.resistor-header span {
+  color: #94a3b8;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.resistor-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 65px;
+}
+
+.resistor-terminal {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  background: #d9b65c;
+  border: 1px solid #8d7132;
+  border-radius: 50%;
+  padding: 0;
+  cursor: crosshair;
+}
+
+.resistor-terminal:hover { background: #66dcbc; border-color: #d9ffff; box-shadow: 0 0 0 3px #50d5ac44; }
+.resistor-terminal.terminal-selected { background: #54e0b8; border-color: #e2fff8; box-shadow: 0 0 0 4px #4fe1b375, 0 0 14px #4fe1b3; }
+
+.resistor-wire {
+  width: 20px;
+  height: 3px;
+  background: #b8c1cc;
+}
+
+.resistor-core {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 82px;
+  height: 25px;
+  background: linear-gradient(
+    180deg,
+    #e8c58b,
+    #c89a5c 50%,
+    #a87943
+  );
+  border: 1px solid #8e673e;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.resistor-band {
+  width: 7px;
+  height: 100%;
+}
+
+.band-one { background: #8b4513; }
+.band-two { background: #171717; }
+.band-three { background: #dc2626; }
+.band-four { background: #d4af37; }
+
+.resistor-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 9px;
+}
+
+.resistor-footer span {
+  color: #94a3b8;
+  font-weight: 800;
+}
+
+.resistor-footer strong {
+  color: #18b99b;
+  font-size: 11px;
+}
